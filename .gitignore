@@ -1,0 +1,9 @@
+.env
+src/migration/versions/dev/*.py
+src/migration/versions/tests/*.py
+
+alembic.ini
+alembic_tests.ini
+venv
+TODO
+*.log
